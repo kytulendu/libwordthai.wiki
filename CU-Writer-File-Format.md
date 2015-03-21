@@ -1,6 +1,6 @@
 #CU-Writer File Format
 
-Todo: may do CWW77 format, RW, RAMA, iRC Standard Word, etc.
+Todo: CWW77 format, CW 1.6 math dot command
 
 Use both KU and TIS-620 for character encoding, look like WordStar file format.
 
